@@ -50,3 +50,4 @@ def normalize_record(
             record[feature] = float(value)
 
     return record
+
